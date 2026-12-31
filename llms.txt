@@ -10,16 +10,15 @@ Contacto: contact@cotessia.com
 
 CoTessIA le da identidad a la inteligencia. La inteligencia artificial se trata como una facultad del sistema completo — no como una función agregada por encima. El trabajo se apoya en las reglas, los datos, la voz y los límites de la empresa, y se mide por lo que cambia en la operación real.
 
-## Capacidades
+## Soluciones
 
-- Ingeniería de Ecommerce: plataformas de ecommerce, arquitecturas escalables, integraciones de pago, gestión de productos e inventario, automatización de operaciones comerciales, optimización de la conversión.
-- Experiencias Web: landing pages, sitios corporativos, aplicaciones web, portales y plataformas digitales, experiencias interactivas e inmersivas, aplicaciones web progresivas.
-- Inteligencia de Búsqueda: auditorías SEO, Optimización para Motores Generativos (GEO), Optimización para Motores de Respuestas (AEO), SEO técnico, datos estructurados, posicionamiento orgánico para buscadores tradicionales y generativos.
-- Inteligencia Artificial: implementación de soluciones de IA, agentes autónomos, asistentes inteligentes, sistemas multiagente, automatización inteligente, integración de modelos de lenguaje, IA para procesos de negocio.
-- Automatización e Integración: automatización de procesos, integración de APIs, conectividad entre plataformas, flujos de trabajo inteligentes, orquestación de sistemas.
-- Ingeniería Digital: arquitectura de software, aplicaciones a medida, backend y frontend, bases de datos, APIs y microservicios, modernización tecnológica, sistemas empresariales.
-- Diseño e Identidad Digital: design systems, identidad digital, UI/UX, interfaces adaptativas, experiencias digitales premium.
-- Inteligencia Tecnológica: auditorías tecnológicas, evaluación de arquitectura, auditorías de rendimiento, seguridad y buenas prácticas, optimización de infraestructura, consultoría tecnológica.
+- Tiendas que venden: ecommerce pensado como infraestructura; tienda rápida bajo campaña, pagos, envíos y back office conectados, base de conversión medible.
+- Web e identidad digital: sitios, aplicaciones y design systems accesibles, rápidos y fieles a la marca.
+- Agentes de IA: Agent Manager orquesta agentes con rol, herramientas y límites que investigan, ejecutan y rinden cuentas.
+- Visibilidad ante las IA: posicionamiento en buscadores y en motores que responden con IA (SEO, GEO, AEO, datos estructurados, llms.txt).
+- Diagnóstico tecnológico: lectura independiente de la tecnología: riesgos, deuda y próximos pasos priorizados.
+
+Capacidades técnicas: Ecommerce · Experiencias web · Búsqueda · Inteligencia artificial · Automatización · Ingeniería · Diseño · Auditoría.
 
 ## Agent Manager
 
@@ -46,16 +45,15 @@ The website defaults to Spanish and offers English from the header language sele
 
 CoTessIA gives intelligence an identity. Artificial intelligence is treated as a faculty of the whole system — not a feature bolted on top. Work is grounded in the company's rules, data, voice and limits, and measured by what changes in the real operation.
 
-## Capabilities
+## Solutions
 
-- Ecommerce Engineering: ecommerce platforms, scalable architectures, payment integrations, product and inventory management, commercial operations automation, conversion optimization.
-- Web Experiences: landing pages, corporate websites, web applications, portals and digital platforms, interactive and immersive experiences, Progressive Web Apps.
-- Search Intelligence: SEO audits, Generative Engine Optimization (GEO), Answer Engine Optimization (AEO), technical SEO, structured data, organic positioning for traditional and generative search engines.
-- Artificial Intelligence: AI solution implementation, autonomous agents, intelligent assistants, multi-agent systems, intelligent automation, language model integration, AI for business processes.
-- Automation & Integration: process automation, API integration, connectivity between platforms, intelligent workflows, system orchestration.
-- Digital Engineering: software architecture, custom applications, backend and frontend, databases, APIs and microservices, technology modernization, enterprise systems.
-- Design & Digital Identity: design systems, digital identity, UI/UX, adaptive interfaces, premium digital experiences.
-- Technology Intelligence: technology audits, architecture assessment, performance audits, security and best practices, infrastructure optimization, technology consulting.
+- Stores that sell: ecommerce built as infrastructure; fast store under campaign load, connected payments, shipping and back office, a measurable conversion baseline.
+- Web and digital identity: accessible, fast sites, applications and design systems true to your brand.
+- AI agents: Agent Manager orchestrates agents with roles, tools and limits that research, execute and answer for their work.
+- Visibility in AI answers: positioning in search engines and in engines that answer with AI (SEO, GEO, AEO, structured data, llms.txt).
+- Technology diagnosis: an independent read of your technology: risks, debt and prioritised next steps.
+
+Technical capabilities: Ecommerce · Web experiences · Search · Artificial intelligence · Automation · Engineering · Design · Audit.
 
 ## Agent Manager
 
