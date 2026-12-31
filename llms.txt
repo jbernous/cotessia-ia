@@ -1,0 +1,71 @@
+# CoTessIA — Inteligencia con Identidad
+
+> CoTessIA es un ecosistema de ingeniería tecnológica enfocado en diseñar, desarrollar e integrar soluciones digitales inteligentes: inteligencia artificial, ingeniería de software, automatización, ecommerce, experiencias web inmersivas, design systems e inteligencia de búsqueda.
+
+URL canónica: https://cotessia.com/
+Idioma: Español (es) — el sitio también está disponible en inglés desde el selector del encabezado
+Contacto: contact@cotessia.com
+
+## Identidad
+
+CoTessIA le da identidad a la inteligencia. La inteligencia artificial se trata como una facultad del sistema completo — no como una función agregada por encima. El trabajo se apoya en las reglas, los datos, la voz y los límites de la empresa, y se mide por lo que cambia en la operación real.
+
+## Capacidades
+
+- Ingeniería de Ecommerce: plataformas de ecommerce, arquitecturas escalables, integraciones de pago, gestión de productos e inventario, automatización de operaciones comerciales, optimización de la conversión.
+- Experiencias Web: landing pages, sitios corporativos, aplicaciones web, portales y plataformas digitales, experiencias interactivas e inmersivas, aplicaciones web progresivas.
+- Inteligencia de Búsqueda: auditorías SEO, Optimización para Motores Generativos (GEO), Optimización para Motores de Respuestas (AEO), SEO técnico, datos estructurados, posicionamiento orgánico para buscadores tradicionales y generativos.
+- Inteligencia Artificial: implementación de soluciones de IA, agentes autónomos, asistentes inteligentes, sistemas multiagente, automatización inteligente, integración de modelos de lenguaje, IA para procesos de negocio.
+- Automatización e Integración: automatización de procesos, integración de APIs, conectividad entre plataformas, flujos de trabajo inteligentes, orquestación de sistemas.
+- Ingeniería Digital: arquitectura de software, aplicaciones a medida, backend y frontend, bases de datos, APIs y microservicios, modernización tecnológica, sistemas empresariales.
+- Diseño e Identidad Digital: design systems, identidad digital, UI/UX, interfaces adaptativas, experiencias digitales premium.
+- Inteligencia Tecnológica: auditorías tecnológicas, evaluación de arquitectura, auditorías de rendimiento, seguridad y buenas prácticas, optimización de infraestructura, consultoría tecnológica.
+
+## Agent Manager
+
+Agent Manager coordina agentes especialistas: Investigación, Desarrollo, Diseño, SEO/GEO, Automatización, Datos y Monitoreo. Los agentes persiguen objetivos: investigan, razonan, usan herramientas y ejecutan procesos bajo reglas y permisos definidos. Este sitio incluye un grafo de orquestación ilustrativo y simulado — no es una transmisión en vivo de un sistema en producción.
+
+## Método
+
+Descubrir → Investigar → Arquitectura → Crear → Integrar → Validar → Evolucionar.
+
+## Contacto
+
+Correo corporativo: contact@cotessia.com
+Usuario social: @cotessia (las URL de los perfiles se publican cuando están verificadas; ninguna se enlaza hasta entonces).
+
+---
+
+# CoTessIA — Intelligence with Identity (English summary)
+
+> CoTessIA is a technology engineering ecosystem focused on designing, developing and integrating intelligent digital solutions: artificial intelligence, software engineering, automation, ecommerce, immersive web experiences, design systems and search intelligence.
+
+The website defaults to Spanish and offers English from the header language selector. Canonical URL: https://cotessia.com/ · Contact: contact@cotessia.com
+
+## Identity
+
+CoTessIA gives intelligence an identity. Artificial intelligence is treated as a faculty of the whole system — not a feature bolted on top. Work is grounded in the company's rules, data, voice and limits, and measured by what changes in the real operation.
+
+## Capabilities
+
+- Ecommerce Engineering: ecommerce platforms, scalable architectures, payment integrations, product and inventory management, commercial operations automation, conversion optimization.
+- Web Experiences: landing pages, corporate websites, web applications, portals and digital platforms, interactive and immersive experiences, Progressive Web Apps.
+- Search Intelligence: SEO audits, Generative Engine Optimization (GEO), Answer Engine Optimization (AEO), technical SEO, structured data, organic positioning for traditional and generative search engines.
+- Artificial Intelligence: AI solution implementation, autonomous agents, intelligent assistants, multi-agent systems, intelligent automation, language model integration, AI for business processes.
+- Automation & Integration: process automation, API integration, connectivity between platforms, intelligent workflows, system orchestration.
+- Digital Engineering: software architecture, custom applications, backend and frontend, databases, APIs and microservices, technology modernization, enterprise systems.
+- Design & Digital Identity: design systems, digital identity, UI/UX, adaptive interfaces, premium digital experiences.
+- Technology Intelligence: technology audits, architecture assessment, performance audits, security and best practices, infrastructure optimization, technology consulting.
+
+## Agent Manager
+
+Agent Manager coordinates specialist agents: Research, Development, Design, SEO/GEO, Automation, Data and Monitoring. Agents pursue objectives; they research, reason, use tools and execute processes under defined rules and permissions. This website includes an illustrative, simulated orchestration graph — not a live production feed.
+
+## Method
+
+Discover → Research → Architect → Create → Integrate → Validate → Evolve.
+
+## Contact
+
+Corporate email: contact@cotessia.com
+Social handle: @cotessia (profile URLs are published when verified; none are linked until then).
